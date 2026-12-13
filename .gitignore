@@ -26,20 +26,17 @@ build/
 .DS_Store
 Thumbs.db
 
-# Old/archive (not for public repo)
+# Local-only material: literature PDFs, LaTeX template bundles, the y-check C
+# source, superseded builds, old experiment artifacts, the v1 archive
+_local/
 old/
-_archive/
-literature/
-Cote/
 thumbnails/
-els-cas-templates/
-elsarticle/
 
 # Temp files
 temp.txt
 orl_compile*.log
 
-# LaTeX source (separate submission)
+# LaTeX source (separate submission workflow)
 *.tex
 *.bib
 *.cls
@@ -53,6 +50,7 @@ Experiments_GMSPP_home.ipynb
 
 # Benchmark archives and families not used in the paper
 benchmarks/*.zip
+benchmarks/2sp.zip
 benchmarks/BENG/
 benchmarks/BKW/
 benchmarks/C/
@@ -61,10 +59,10 @@ benchmarks/GCUT/
 benchmarks/NGCUT/
 benchmarks/N_T/
 benchmarks/T/
-benchmarks/gcut_test/
-benchmarks/test_c.json
-benchmarks/2sp.zip
-
-# Paper sources live in a separate submission workflow
-paper_v2/
 benchmarks/gcut_test*
+benchmarks/test_c.json
+
+# Manuscript, submission snapshots and peer-review material (not for public repo)
+paper_v2/
+submission_*/
+revision_*/
